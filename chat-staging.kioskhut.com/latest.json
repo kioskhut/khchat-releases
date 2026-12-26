@@ -1,10 +1,10 @@
 {
-  "version": "0.2.19",
-  "pub_date": "2026-12-24T22:26:09.697Z",
+  "version": "0.2.20",
+  "pub_date": "2026-12-26T16:34:19.167Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmhEYW51d1VSTk1rUGthdVRFeG9QVHpvRDB4WTdsSEdPaEFVem0xQWZ1dlhvVkw1MVI0bi9VT1IvN3dPNzRlYXNOL3p5QTF6THVmTlBSYTM3NGRqT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUxMTY3CWZpbGU6S0hDaGF0XzAuMi4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjE5CnVkUUFWZlNWdGpMSGhmNHdNUFJEOWt6THQ1S3VUN1ErN2xYdDEyTTlDZlNlRFl5NG1XS21DQjM3dWNvUStNWW1RckRRVlY4L1BuR2tTeUorKzZZaEJ3PT0K",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.19/KHChat-Setup-0.2.19.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnFLN2RoZHozRFQ0TGVMSlVTdlFTTXYwbGNFMDFtZU5xYmdhQ1ZPYmVPMS9kdzRnZUJvcHd2b0ZiREIxbmszY0NOZFRITmVDam8xaVM0SituY0NqTXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAyODU4CWZpbGU6S0hDaGF0XzAuMi4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIwCjBzdnErM1ZzbmFMNWMwSmUzTHVnekJCV2hmZURZVmVmSk5hWUY5VHlJNC9Ncy81d1lVbkw2NS81dHArclJDYXR1V3BsSklaMU9rM1A2bnl6am5oT0RBPT0K",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.20/KHChat-Setup-0.2.20.exe"
     }
   }
 }
