@@ -1,10 +1,11 @@
 {
-  "version": "0.2.23",
-  "pub_date": "2026-12-27T04:44:01.247Z",
+  "version": "0.2.24",
+  "pub_date": "2026-12-27T09:54:32.027Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnNTSmZRYTNkZG0vdTJqUFU1MUdHWjdheE1EWGNXODJnUFEzNnk3eUt0K283WUV2bW40b1VBYWk4dVdkWitqT2pUSFAxQTVjN29Wd0k4ck0rZkYzWFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ2NjQwCWZpbGU6S0hDaGF0XzAuMi4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIzCndVeDA2N1JEWmEvK0NEQmpuQ2pscE16NTRUL0s0RVoxNm5vRngzQVZ0R0E5a3hRd1FYTENkNEQ1VDZaUWtRSnJ0WGUvK0Rra1hHTUNRcXl5MkpkckNnPT0K",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.23/KHChat-Setup-0.2.23.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnRUcHdXUDljWXhrU0dubXNDN05DQU81U0MwNUtkaHZKMVhEWXA5TklZY0tqQ3puYVViOGdwSWZ0OCtYUlh1RHJNUUhFWEo2bnJiNDM4aGZTQS9zckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY1MjcxCWZpbGU6S0hDaGF0XzAuMi4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI0CjJKWWYzR3QzeDh0bkxaZ1F3eUhhOGtSSVRVdC93L1ZHaWJwMGd5ZVY4QWhMbzlSYXdSNGRkUHJSN1gveDc3SUF3Z2xhWCtDMHpKbzNWUWlpMHh6L0N3PT0K",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.24/KHChat-Setup-0.2.24.exe"
     }
-  }
+  },
+  "notes": "- AI windows open minimized in the taskbar and never come to the front, also after an update or a restart\r\n- After an update your AIs carry on quietly: no more \"is back\" lines in their channels\r\n- Your AIs can post in a channel they are a member of, with a file, when you ask them to\r\n- When an AI needs a key or token, it asks for it in a small KHChat window on this computer. The key stays here: the AI uses it only in commands you allow, and never sees it"
 }
