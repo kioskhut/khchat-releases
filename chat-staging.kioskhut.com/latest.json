@@ -1,11 +1,11 @@
 {
-  "version": "0.2.24",
-  "pub_date": "2026-12-27T09:54:32.027Z",
+  "version": "0.2.25",
+  "pub_date": "2026-12-28T06:31:55.923Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnRUcHdXUDljWXhrU0dubXNDN05DQU81U0MwNUtkaHZKMVhEWXA5TklZY0tqQ3puYVViOGdwSWZ0OCtYUlh1RHJNUUhFWEo2bnJiNDM4aGZTQS9zckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY1MjcxCWZpbGU6S0hDaGF0XzAuMi4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI0CjJKWWYzR3QzeDh0bkxaZ1F3eUhhOGtSSVRVdC93L1ZHaWJwMGd5ZVY4QWhMbzlSYXdSNGRkUHJSN1gveDc3SUF3Z2xhWCtDMHpKbzNWUWlpMHh6L0N3PT0K",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.24/KHChat-Setup-0.2.24.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRm9BdFJhbzdndHdXUkhWQmc4WjhjUlNDdURqSEsvK0RqTU9KYzNDNUdTeURkYy9wTHdqek9ERzlxMGZYUFBMMys1M09keTJCU2JhV0doRnpEeXQ2YndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5NTE1CWZpbGU6S0hDaGF0XzAuMi4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI1CnNBSG9qUnlqNEdNR1Y2Ym5WVW9xUnlrbUNBVVVqbEtORHFVbmthdHV5SlA0Q21oUXhGT0tpQm5JeFJ4OGMzWklVV2dUaWt5RzU1TkhQcGFzRzhsWURBPT0K",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.25/KHChat-Setup-0.2.25.exe"
     }
   },
-  "notes": "- AI windows open minimized in the taskbar and never come to the front, also after an update or a restart\r\n- After an update your AIs carry on quietly: no more \"is back\" lines in their channels\r\n- Your AIs can post in a channel they are a member of, with a file, when you ask them to\r\n- When an AI needs a key or token, it asks for it in a small KHChat window on this computer. The key stays here: the AI uses it only in commands you allow, and never sees it"
+  "notes": "- A message you pop out can open in a window of its own, which minimises and hides with KHChat\n- When one of your AIs sends a wrong message, it deletes it and sends the right one, so the chat stays clean"
 }
