@@ -1,11 +1,11 @@
 {
-  "version": "0.2.25",
-  "pub_date": "2026-12-28T06:31:55.923Z",
+  "version": "0.2.26",
+  "pub_date": "2026-12-29T03:21:26.538Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRm9BdFJhbzdndHdXUkhWQmc4WjhjUlNDdURqSEsvK0RqTU9KYzNDNUdTeURkYy9wTHdqek9ERzlxMGZYUFBMMys1M09keTJCU2JhV0doRnpEeXQ2YndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5NTE1CWZpbGU6S0hDaGF0XzAuMi4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI1CnNBSG9qUnlqNEdNR1Y2Ym5WVW9xUnlrbUNBVVVqbEtORHFVbmthdHV5SlA0Q21oUXhGT0tpQm5JeFJ4OGMzWklVV2dUaWt5RzU1TkhQcGFzRzhsWURBPT0K",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.25/KHChat-Setup-0.2.25.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmgyRmNvVXpXbTdZc25aR0xzVzFieWl4NzNJVkxrWnM5a2ViNFN1amRUSkdGZnBBNVlqMU9hVDU5dElqMkgrOUR6QVA2OXVwVDg0Mm5vMXNsbUFETkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE0NDg2CWZpbGU6S0hDaGF0XzAuMi4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI2CmV3TjNJTG5vYXNZWHA1Tk9CTE5idURkdTNkYkJMdm9ObjgyZVJaSUNnRkVKZXlOenBwNXVhQngvTWIwOW8yYWpkd1dMUGQxdFdkN2lQbFFyb1FUVkN3PT0K",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.26/KHChat-Setup-0.2.26.exe"
     }
   },
-  "notes": "- A message you pop out can open in a window of its own, which minimises and hides with KHChat\n- When one of your AIs sends a wrong message, it deletes it and sends the right one, so the chat stays clean"
+  "notes": "- Speak to write and Talk to AI use Windows' own speech recognition: the words appear while you speak (turn on Online speech recognition in Windows Settings → Privacy & security → Speech)\r\n- An AI with Full Access keeps it after KHChat restarts in the middle of its task"
 }
