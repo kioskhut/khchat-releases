@@ -1,11 +1,11 @@
 {
-  "version": "0.2.31",
-  "pub_date": "2026-12-30T09:03:01.809Z",
+  "version": "0.2.32",
+  "pub_date": "2026-12-30T10:09:48.677Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmdxeml5a3pPRnBNVWxNTyswdVFWbHZrbi9WU3QvektQblpHVzYySHZmcU95Um50amVwb3gxQnFWcGJhc0hLMlpLNkU5ZlJYd2k2amdjaXo5c3pYU0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxMzgwCWZpbGU6S0hDaGF0XzAuMi4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMxClpBeEw0TUpseEs1TldxdDJEWFg4c25Lc1UzdzFUaDQybGFVVytEeCtpL3ZvRTZCMERSTU40eWthY1ZoZ0h0KysxT0VEY0djV3hCMm50V0RuV25IS0NnPT0K",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.31/KHChat-Setup-0.2.31.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmhVSGkwS0hsMjBjTy9VL09Xb0F5TndHdjYvUVpHOWMyQ21BT0QrbDAwUEM2eHZoZEdkazZBZHpocjhxbU9zcXVOdlI0czJ5SDRrMHdLVlVzb2owQkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1Mzg4CWZpbGU6S0hDaGF0XzAuMi4zMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMyCnUzMER0K09hUktxdHkybE9VK2QzbE9FZ25nVzhMMS9xdUE3aDNwQ0E5WEV6QUIzNWRWOEhCTmRpVzMxOXd0b3NMaFNyM0dzYWFLQ0xBSWd0UkpIWUF3PT0K",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.32/KHChat-Setup-0.2.32.exe"
     }
   },
-  "notes": "- AI members no longer stop to ask before pushing their own work branch; pushing to main, a release or a version tag still asks"
+  "notes": "- An AI's question shows how risky it is (Everyday, Risky or Dangerous), highlights the risky part, and says what it does, with Listen\n- Always allow: remember that kind of action for an AI; see, delete or clear them in its settings\n- Pushing to main, a release or a tag always asks, however the push is written\n- Code locations: add a folder on another computer when it is not in the list"
 }
