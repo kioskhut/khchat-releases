@@ -5,6 +5,10 @@
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmhVSGkwS0hsMjBjTy9VL09Xb0F5TndHdjYvUVpHOWMyQ21BT0QrbDAwUEM2eHZoZEdkazZBZHpocjhxbU9zcXVOdlI0czJ5SDRrMHdLVlVzb2owQkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1Mzg4CWZpbGU6S0hDaGF0XzAuMi4zMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMyCnUzMER0K09hUktxdHkybE9VK2QzbE9FZ25nVzhMMS9xdUE3aDNwQ0E5WEV6QUIzNWRWOEhCTmRpVzMxOXd0b3NMaFNyM0dzYWFLQ0xBSWd0UkpIWUF3PT0K",
       "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.32/KHChat-Setup-0.2.32.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnAwc0ZwSEZlVmJTVk5oc1FidDVOUHM0QkpTRk1aMUZpVmZJcTRaNElsdTFPSlQydS9HbmY5SkNRSXJDTUM0MVdJVGlaMlNBbUgrT3NvcEtIcG9GMmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU0MTc0CWZpbGU6S0hDaGF0LU1hYy0wLjIuMzMuYXBwLnRhci5negp3dnI4NFdhTEtXYW1WdW45NzcxK1dEYVpZL2oyNmJKYWFkczdyaE9leEs3aXQxZ0VSTFRwTEY2ZlFBeWUwN0duZmxmUFo4TDJQMnpIQnN4QllYMHlCQT09Cg==",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/mac-v0.2.33/KHChat-Mac-0.2.33.app.tar.gz"
     }
   },
   "notes": "- An AI's question shows how risky it is (Everyday, Risky or Dangerous), highlights the risky part, and says what it does, with Listen\n- Always allow: remember that kind of action for an AI; see, delete or clear them in its settings\n- Pushing to main, a release or a tag always asks, however the push is written\n- Code locations: add a folder on another computer when it is not in the list"
