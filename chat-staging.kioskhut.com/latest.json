@@ -1,11 +1,11 @@
 {
-  "version": "0.2.30",
-  "pub_date": "2026-12-29T23:24:41.835Z",
+  "version": "0.2.31",
+  "pub_date": "2026-12-30T09:03:01.809Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmk5RWlaYWxKRG5GMDZFLzVCM3VtcGc1eUhsKzNmbytkSTdqbk5QOUVmWkV2L1ZFUGVOV1dsdmg1eUkvU01UWlNLSHNyT1AvMGV0UGxSTmJWSzlJK1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg2NjgxCWZpbGU6S0hDaGF0XzAuMi4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMwCklxSHNIUWViRVlKNUU4bW5MZ215dC9XRTRWc0t3cXlOL0ZkaG9ZbTBDY21tMjVpUEo4ajBQckRtd1gwYzRsYlEvc0ZVN1kxbWxrUStGVzY1TUdLOERRPT0K",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.30/KHChat-Setup-0.2.30.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmdxeml5a3pPRnBNVWxNTyswdVFWbHZrbi9WU3QvektQblpHVzYySHZmcU95Um50amVwb3gxQnFWcGJhc0hLMlpLNkU5ZlJYd2k2amdjaXo5c3pYU0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxMzgwCWZpbGU6S0hDaGF0XzAuMi4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMxClpBeEw0TUpseEs1TldxdDJEWFg4c25Lc1UzdzFUaDQybGFVVytEeCtpL3ZvRTZCMERSTU40eWthY1ZoZ0h0KysxT0VEY0djV3hCMm50V0RuV25IS0NnPT0K",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.31/KHChat-Setup-0.2.31.exe"
     }
   },
-  "notes": "- With Full Access, AI members no longer stop to ask before reading the files you send them or their own log; only their keys and KHChat's own settings are still asked\n- An AI that reads a request gets its attached files (screenshots, logs) on this computer\n- Add files and screenshots to a client request\n- Linking your email or a drive first shows whose KHChat gets it\n- An AI's call says \"KHChat call\" and its words"
+  "notes": "- AI members no longer stop to ask before pushing their own work branch; pushing to main, a release or a version tag still asks"
 }
