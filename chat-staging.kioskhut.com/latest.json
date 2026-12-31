@@ -1,15 +1,15 @@
 {
-  "version": "0.2.34",
-  "pub_date": "2026-12-30T19:33:17.032Z",
+  "version": "0.2.36",
+  "pub_date": "2026-12-31T09:56:56.585Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmloUGp6cC8vSDBkNk5yMnJIZnozcThMYmRERnJhNHB6ODFBaTcxZXZLS3dITFFSVm1waSswTERRcm1QRnJGalpPRm9zcllvK3VsZkEwTUxuYWxTcmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU5MTk2CWZpbGU6S0hDaGF0XzAuMi4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjM0Cng5QVBxVVJyWXovL3R3ZlB1N25OdUtFN2xxMk5kTTZ1dW10aVR1bkc5clR6RVJiemQ4cy8ybXJicVhNNUx4ZzJ1cXhFTHNkNjFWdmR0bnBSb0xRNEN3PT0K",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.34/KHChat-Setup-0.2.34.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRm1MS3FmZGdSQVJ6VDdqSVF3Y1NtL2o5MFpJQmh4anhSNWJsbGoyQkZPVEo2U1QzaWpOOHFUVDFqREV1Y1RCUk5iOXl3VHl2aW83MHJZTFhTbXBRZ0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzExMDE1CWZpbGU6S0hDaGF0XzAuMi4zNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjM2CjdZNDZVVnJDMWtBRStOR1hzQTV2N2t0RkJUVVl0ci9GTW8yVEllVWwxU2Z2Y0tYZnMrNUNJUzhqNFEwWTYxbnFpMXo3Z09SVmlVZXVxVi9KNnFwV0RRPT0K",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/windows-v0.2.36/KHChat-Setup-0.2.36.exe"
     },
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmt3bk5pU0UvUUJqc1d6TnVzdndYRzRQTkwwYXBsZDRRdjV3dkd2Y2k1WnRrWkhXd0VlVG4zZjRNRzdBQVZuMThLRFZ0UVVicFdTd3EwdVdDNDdXb0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NDM4CWZpbGU6S0hDaGF0LU1hYy0wLjIuMzUuYXBwLnRhci5negpwRzRIeWZobVUzMFFXcFlscUYvNlpYaEN1ZXh4VldNRnVzYXVsUmJEckk0S2MvaFBZbnIyVExlbEJsZ3NhVzM4bjIxRFludkE2eVgvWHMzanhiM1BEQT09Cg==",
       "url": "https://github.com/kioskhut/khchat-releases/releases/download/mac-v0.2.35/KHChat-Mac-0.2.35.app.tar.gz"
     }
   },
-  "notes": "- Your AI members come back by themselves within a minute if something stopped their program\n- An AI's command that stops programs by name now asks first, as Dangerous\n- New AIs work freely in their folder, asking only before risky steps\n- Talk to AI: the voice starts in about a second, keeps one voice for the whole call, and the words show as they are said\n- In a call with an AI, tapping an answer answers at once"
+  "notes": "- Screenshots into the message box: click a window, drag an area, or take the entire desktop, over all your monitors (Ctrl + Shift + S)\n- KHChat itself can be left out of a screenshot, or be in it\n- A project folder AI may already use is simply accepted"
 }
