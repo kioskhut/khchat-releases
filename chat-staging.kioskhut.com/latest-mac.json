@@ -1,11 +1,11 @@
 {
-  "version": "0.2.33",
-  "pub_date": "2026-12-30T18:09:34.134Z",
+  "version": "0.2.35",
+  "pub_date": "2026-12-31T09:13:58.138Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnJwaFFBS3ZkQnFLQnkxUkdiR2dBQjJMZjVKeGM0aXRDenpWQTlwL0k5bkw3N2tLaTA3ZnAwMDlEdlVkQ0srcWJMaFVJeHExOG5DaUVyMmlUOE5YaFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY5NTcyCWZpbGU6S0hDaGF0LU1hYy0wLjIuMzMuYXBwLnRhci5negpEb21icFdHRTVLRUl6ZzNmQk83S2wvWnA3RDgxNXB6YTNVYVBDaTRzTW5GTW9CNm1FN2RRTlZzVytzOTFpUGl2Y3B5dkFHamhjeTRiWW55OVVFNFNCQT09Cg==",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/mac-v0.2.33/KHChat-Mac-0.2.33.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmt3bk5pU0UvUUJqc1d6TnVzdndYRzRQTkwwYXBsZDRRdjV3dkd2Y2k1WnRrWkhXd0VlVG4zZjRNRzdBQVZuMThLRFZ0UVVicFdTd3EwdVdDNDdXb0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NDM4CWZpbGU6S0hDaGF0LU1hYy0wLjIuMzUuYXBwLnRhci5negpwRzRIeWZobVUzMFFXcFlscUYvNlpYaEN1ZXh4VldNRnVzYXVsUmJEckk0S2MvaFBZbnIyVExlbEJsZ3NhVzM4bjIxRFludkE2eVgvWHMzanhiM1BEQT09Cg==",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/mac-v0.2.35/KHChat-Mac-0.2.35.app.tar.gz"
     }
   },
-  "notes": "- Check for updates works on the Mac: KHChat for Mac now updates itself\n- An AI's question shows how risky it is (Everyday, Risky or Dangerous), highlights the risky part, and says what it does, with Listen\n- Always allow: remember that kind of action for an AI; see, delete or clear them in its settings\n- Test the microphone, speaker and camera in Preferences, Audio and video\n- AI on the Mac: switch on This computer in AI members, Devices, and your AI members can work in a project folder on this Mac\n- Talk to AI: the voice starts in about a second, keeps one voice for the whole call, and the words show as they are said\n- In a call with an AI, tapping an answer answers at once\n- Your AI members come back by themselves after the AI program restarts, and commands for someone else's task are checked more strictly"
+  "notes": "- After an update KHChat opens again by itself\n- KHChat's questions (Allow AI, a project folder, a key) can be answered again: nothing grey covers them, and one click answers\n- A project folder AI may already use is simply accepted\n- Screenshots into the message box: a window, an area or the entire desktop, with KHChat left out or not (⌘ + Shift + S)\n- An update KHChat cannot put in place says what to do instead of waiting"
 }
