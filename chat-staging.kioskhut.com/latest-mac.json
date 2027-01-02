@@ -1,11 +1,11 @@
 {
-  "version": "0.2.37",
-  "pub_date": "2027-01-02T09:58:37.154Z",
+  "version": "0.2.38",
+  "pub_date": "2027-01-02T19:04:30.254Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnBBM2lZRlpsZHdYeVNxZEpPMVV3VTEzY3hUWkp5L1V0RnNmUTBxQjNLRW9jUkNjRFN3bjdlazU4YTB3d1lLakZHbzNhcmkvVGNRS3ZYSE5xTklGdUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgzOTE3CWZpbGU6S0hDaGF0LU1hYy0wLjIuMzcuYXBwLnRhci5negp0djEzQklBNWNNb2RDc1lTL0JidzZiWjNyY3FETUswSDgvRXcrTDhDWWFGUDRPY08xc1ZzK0FyUGhBWS9pZE5OVWMxYnI2eWY5YXVPOG1va2NrTGJEdz09Cg==",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/mac-v0.2.37/KHChat-Mac-0.2.37.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnFvL0ZLQy9BZU9wdWNuTW13MEM5QVhFemhFbS9oaUE5WFpvV2lPNG01UkhaRE55SVlBeXlFcFptTXovUTF3TjlZZ04rZmQyNk1vblFRd2JxU1VTSUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE2NjcwCWZpbGU6S0hDaGF0LU1hYy0wLjIuMzguYXBwLnRhci5negpYU1JncXN4cEVadU5PSWpMdno3OU5jS3ZwVWZVbTUvbWNKNEdjTzYxVEJNOVloUFJFL01QNmZ3R29lcHJrUWdIWmhna0FkWXZUTE5kc3Jaa05tY1dEUT09Cg==",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/mac-v0.2.38/KHChat-Mac-0.2.38.app.tar.gz"
     }
   },
-  "notes": "- Download saves files in Downloads again, with Open and Show in folder\n- An AI's to-do list shows live in the bar at the top of its chat\n- Notifications have buttons and a field, so you can answer without opening KHChat\n- An AI can keep this Mac from going to sleep, and you decide what its display does (Agents tab)\n- An AI can run AIs of its own, shown under it in the list\n- A likely reply to an AI is ready in the message box"
+  "notes": "- Authenticator: the 6-digit codes of your other accounts, on all your devices; share a team login's codes with colleagues\n- Lock KHChat with Touch ID or the password of your Mac (Preferences, Privacy and devices)\n- An AI can ask you for one sign-in code: you unlock and give that one code, never the key"
 }
