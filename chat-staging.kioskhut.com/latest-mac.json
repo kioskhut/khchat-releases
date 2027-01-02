@@ -1,11 +1,11 @@
 {
-  "version": "0.2.35",
-  "pub_date": "2026-12-31T09:13:58.138Z",
+  "version": "0.2.37",
+  "pub_date": "2027-01-02T09:58:37.154Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRmt3bk5pU0UvUUJqc1d6TnVzdndYRzRQTkwwYXBsZDRRdjV3dkd2Y2k1WnRrWkhXd0VlVG4zZjRNRzdBQVZuMThLRFZ0UVVicFdTd3EwdVdDNDdXb0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NDM4CWZpbGU6S0hDaGF0LU1hYy0wLjIuMzUuYXBwLnRhci5negpwRzRIeWZobVUzMFFXcFlscUYvNlpYaEN1ZXh4VldNRnVzYXVsUmJEckk0S2MvaFBZbnIyVExlbEJsZ3NhVzM4bjIxRFludkE2eVgvWHMzanhiM1BEQT09Cg==",
-      "url": "https://github.com/kioskhut/khchat-releases/releases/download/mac-v0.2.35/KHChat-Mac-0.2.35.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnkxSzdycFdCRnBBM2lZRlpsZHdYeVNxZEpPMVV3VTEzY3hUWkp5L1V0RnNmUTBxQjNLRW9jUkNjRFN3bjdlazU4YTB3d1lLakZHbzNhcmkvVGNRS3ZYSE5xTklGdUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODgzOTE3CWZpbGU6S0hDaGF0LU1hYy0wLjIuMzcuYXBwLnRhci5negp0djEzQklBNWNNb2RDc1lTL0JidzZiWjNyY3FETUswSDgvRXcrTDhDWWFGUDRPY08xc1ZzK0FyUGhBWS9pZE5OVWMxYnI2eWY5YXVPOG1va2NrTGJEdz09Cg==",
+      "url": "https://github.com/kioskhut/khchat-releases/releases/download/mac-v0.2.37/KHChat-Mac-0.2.37.app.tar.gz"
     }
   },
-  "notes": "- After an update KHChat opens again by itself\n- KHChat's questions (Allow AI, a project folder, a key) can be answered again: nothing grey covers them, and one click answers\n- A project folder AI may already use is simply accepted\n- Screenshots into the message box: a window, an area or the entire desktop, with KHChat left out or not (⌘ + Shift + S)\n- An update KHChat cannot put in place says what to do instead of waiting"
+  "notes": "- Download saves files in Downloads again, with Open and Show in folder\n- An AI's to-do list shows live in the bar at the top of its chat\n- Notifications have buttons and a field, so you can answer without opening KHChat\n- An AI can keep this Mac from going to sleep, and you decide what its display does (Agents tab)\n- An AI can run AIs of its own, shown under it in the list\n- A likely reply to an AI is ready in the message box"
 }
